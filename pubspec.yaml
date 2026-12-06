@@ -1,0 +1,28 @@
+name: flutter_ui_base
+description: Reusable source-derived Flutter Atomic, Composite and Pattern UI primitives.
+version: 0.4.12
+publish_to: none
+repository: https://github.com/hoony5/boiled-flutter-ui-base
+issue_tracker: https://github.com/hoony5/boiled-flutter-ui-base/issues
+environment:
+  sdk: ^3.13.0
+dependencies:
+  flutter:
+    sdk: flutter
+  readmore: ^3.0.0
+  shadcn_ui: ^0.56.1
+  flutter_svg: ^2.3.0
+  vector_graphics: ^1.2.3
+  figma_squircle: ^0.6.3
+dev_dependencies:
+  fake_async: ^1.3.3
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: false
+
+topics:
+  - flutter
+  - widgets
+  - ui
